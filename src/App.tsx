@@ -56,7 +56,7 @@ type Program = {
   live?: boolean;
 };
 
-const streamUrl = 'https://usa13.fastcast4u.com/proxy/ricardo1975?mp=/1';
+const streamUrl = 'https://cast10.midiazdx.com.br:10228/index.html?sid=1';
 
 const fallbackSongs: Song[] = [
   { id: 'demo-1', position: 1, title: 'Haverá Sinais', artist: 'Jorge & Mateus, Lauana Prado', genre: 'Sertanejo', cover_url: null, votes: 248, trend: 'up' },
