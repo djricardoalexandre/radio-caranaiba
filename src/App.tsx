@@ -71,7 +71,7 @@ type Program = {
   live?: boolean;
 };
 
-const streamUrl = 'https://usa13.fastcast4u.com/proxy/ricardo1975?mp=/1';
+const streamUrl = 'https://server15.srvsh.com.br:8730/stream';
 const officialSiteUrl = 'https://radiocaranaiba.netlify.app/';
 const fatoRealUrl = 'https://fatoreal.com.br/';
 
